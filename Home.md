@@ -1,4 +1,4 @@
-```
+```php
 
 class Layout extends View
 {
@@ -30,7 +30,7 @@ class MainPage extends Layout
 
 ```
 
-```
+```php
 $view = new MainPage();
 echo $view->render(['foo' => 'World']);
 ```
